@@ -25,3 +25,7 @@ A Claude Code plugin marketplace with skills for OroCommerce 7.0 storefront and 
 Each skill's `SKILL.md` describes its steps, placeholders and verification. No skill edits `vendor/`.
 
 Some skills mention optional companion skills (for example a browser-testing skill); they work without them.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

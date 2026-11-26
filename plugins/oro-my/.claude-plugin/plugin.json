@@ -33,5 +33,6 @@
     "image-filters",
     "liip-imagine",
     "resize-all"
-  ]
+  ],
+  "license": "MIT"
 }
