@@ -1,0 +1,47 @@
+{#
+    Paints the back-office sidebar in the color picked under System Configuration > Commerce > Design > Theme,
+    so stage, dev and production instances can be told apart at a glance. Every value comes from
+    BackofficeSidebarColorProvider, which only lets a six-digit hex color through.
+#}
+{% set palette = __PREFIX___backoffice_sidebar_palette() %}
+{% if palette %}
+    <style>
+        .main-menu-sided {
+            --instance-sidebar-bg: {{ palette.background }};
+            --instance-sidebar-fg: {{ palette.foreground }};
+            --instance-sidebar-hover: {{ palette.hover }};
+        }
+
+        .main-menu-sided,
+        .main-menu-sided .nav-multilevel,
+        .main-menu-sided .main-menu__header,
+        .main-menu-sided .accordion-toggle.title-level-1.collapsed {
+            background-color: var(--instance-sidebar-bg) !important;
+        }
+
+        .main-menu-sided .title-level-1,
+        .main-menu-sided .title-level-1 .menu-icon,
+        .main-menu-sided .main-menu-toggler,
+        .main-menu-sided .scrolling-overlay-btn {
+            color: var(--instance-sidebar-fg) !important;
+        }
+
+        .main-menu-sided .main-menu-toggler,
+        .main-menu-sided .scrolling-overlay-btn,
+        .main-menu-sided .accordion-toggle.title-level-1.collapsed:hover,
+        .main-menu-sided.minimized .dropdown-level-1:hover > a {
+            background-color: var(--instance-sidebar-hover) !important;
+        }
+
+        .main-menu-sided.minimized .dropdown-level-1.active:not(:hover) > a {
+            background-color: var(--instance-sidebar-fg) !important;
+        }
+
+        .main-menu-sided.minimized .dropdown-level-1.active:not(:hover) .title-level-1,
+        .main-menu-sided.minimized .dropdown-level-1.active:not(:hover) .title-level-1 .menu-icon,
+        .main-menu-sided:not(.minimized) .accordion-toggle.title-level-1:not(.collapsed),
+        .main-menu-sided:not(.minimized) .accordion-toggle.title-level-1:not(.collapsed) .menu-icon {
+            color: var(--instance-sidebar-bg) !important;
+        }
+    </style>
+{% endif %}

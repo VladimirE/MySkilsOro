@@ -1,0 +1,8 @@
+layout:
+    actions:
+        # Header → "Sticky Header" theme option: the modifier class opts the header into
+        # components/page-header.scss, which keeps it pinned while scrolling down.
+        - '@appendOption':
+            id: page_header
+            optionName: attr.class
+            optionValue: '=data["theme_configuration"].getThemeConfigurationOption("header__sticky_header") ? "page-header--always-sticky" : ""'

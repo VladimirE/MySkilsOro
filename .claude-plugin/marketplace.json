@@ -1,0 +1,23 @@
+{
+  "name": "vlad-oro",
+  "description": "OroCommerce 7.0 frontend and theme skills for Claude Code.",
+  "version": "0.7.0",
+  "owner": {
+    "name": "Vladimir Yeremenko"
+  },
+  "plugins": [
+    {
+      "name": "oro-my",
+      "source": "./plugins/oro-my",
+      "description": "OroCommerce 7.0 frontend skills: OroDC/browser access, strict SCSS builds, WYSIWYG theme fonts, responsive CMS images, a sticky-header theme option, a per-instance back-office sidebar color, an upgrade image-sizes check (which product image sizes changed, and the resize-all commands that pre-warm only those), and a brand-assets toolkit that finds, verifies and prepares logos and favicons.",
+      "category": "foundation",
+      "keywords": [
+        "oro",
+        "orocommerce",
+        "frontend",
+        "scss",
+        "orodc"
+      ]
+    }
+  ]
+}

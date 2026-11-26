@@ -1,0 +1,15 @@
+/* @theme: __THEME__; */
+
+// "Sticky Header" theme option (Header section of the theme configuration). Stock Oro hides the header
+// while scrolling down: with a standalone main menu and no other sticky panel it rolls the header up via a
+// negative top offset, and with other sticky panels it slides it out via transform. Both are neutralised
+// with the vendor selectors' own shape so their specificity is matched.
+.page-header--always-sticky.sticky--top {
+    &.page-header--standalone-main-menu:not(:has(~ .page-main .sticky, :hover, [aria-expanded='true'])) {
+        --sticky-position-top-offset: 0;
+    }
+
+    &.in-sticky.scroll-down:not(:has([aria-expanded='true'])) {
+        transform: none;
+    }
+}

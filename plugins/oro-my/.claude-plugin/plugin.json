@@ -1,0 +1,37 @@
+{
+  "name": "oro-my",
+  "description": "OroCommerce 7.0 frontend skills: OroDC/browser access, strict SCSS builds, WYSIWYG theme fonts, responsive CMS images, a sticky-header theme option, a per-instance back-office sidebar color, an upgrade image-sizes check (which product image sizes changed, and the resize-all commands that pre-warm only those), and a brand-assets toolkit that finds, verifies and prepares logos and favicons.",
+  "version": "0.7.0",
+  "author": {
+    "name": "Vladimir Yeremenko"
+  },
+  "keywords": [
+    "oro",
+    "orocommerce",
+    "frontend",
+    "scss",
+    "orodc",
+    "wysiwyg",
+    "grapesjs",
+    "fonts",
+    "theme-configuration",
+    "sticky-header",
+    "responsive-images",
+    "webp",
+    "custom-css",
+    "product-grid",
+    "footer",
+    "backoffice",
+    "sidebar-color",
+    "brand-assets",
+    "logo",
+    "favicon",
+    "svg",
+    "brandfetch",
+    "logo-dev",
+    "upgrade",
+    "image-filters",
+    "liip-imagine",
+    "resize-all"
+  ]
+}
